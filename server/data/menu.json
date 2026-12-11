@@ -105,7 +105,9 @@
     "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=80",
     "popular": true,
     "available": true,
-    "isDailySpecial": false,
+    "isDailySpecial": true,
+    "prepTimeMinutes": 3,
+    "calories": 140,
     "sizeOptions": [
       {
         "id": "S",
@@ -189,9 +191,7 @@
         "name": "House Whipped Cream",
         "price": 0.5
       }
-    ],
-    "prepTimeMinutes": 3,
-    "calories": 140
+    ]
   },
   {
     "id": "brew-03",
